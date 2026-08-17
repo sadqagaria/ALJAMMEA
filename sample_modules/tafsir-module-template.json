@@ -1,0 +1,22 @@
+{
+  "id": "tafsir_template_replace_me",
+  "title": "قالب تفسير — استبدل البيانات قبل الاستيراد",
+  "type": "tafsir",
+  "author": "اسم المؤلف",
+  "source": "اسم المصدر الموثق",
+  "sourceUrl": "https://example.org",
+  "publisher": "اسم الناشر",
+  "edition": "رقم الطبعة",
+  "version": "1.0.0",
+  "license": "اكتب نص الترخيص الذي يسمح بإعادة النشر",
+  "formatVersion": 1,
+  "records": {
+    "1:1": {
+      "content": "ضع نص المصدر هنا دون تعديل.",
+      "volume": "1",
+      "page": "1",
+      "reference": "مرجع المصدر",
+      "sourceRecordId": "example-1"
+    }
+  }
+}

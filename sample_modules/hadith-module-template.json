@@ -1,0 +1,27 @@
+{
+  "id": "hadith_template_replace_me",
+  "title": "قالب أحاديث مرتبطة بالآيات",
+  "type": "hadith",
+  "author": "مُعدّ قاعدة البيانات",
+  "source": "المصدر الموثق",
+  "sourceUrl": "https://example.org",
+  "publisher": "الناشر",
+  "edition": "الطبعة",
+  "version": "1.0.0",
+  "license": "اكتب نص الترخيص الذي يسمح بإعادة النشر",
+  "formatVersion": 1,
+  "records": {
+    "2:255": {
+      "content": "ضع المحتوى الموثق هنا.",
+      "book": "اسم كتاب الحديث",
+      "chapter": "اسم الباب",
+      "hadithNumber": "رقم الحديث",
+      "grade": "درجة الحديث",
+      "scholar": "العالم/المحقق",
+      "volume": "1",
+      "page": "1",
+      "reference": "المرجع الكامل",
+      "sourceRecordId": "example-hadith-1"
+    }
+  }
+}

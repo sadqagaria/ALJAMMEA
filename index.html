@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c3558">
+  <meta name="google" content="notranslate">
+  <meta name="description" content="الجامع لكلام الجامع — قارئ مصحف عربي من 604 صفحات مع البحث والتعلّم والمحتوى الموثق.">
+  <title>الجامع لكلام الجامع</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <noscript><div class="fatal">يحتاج التطبيق إلى تفعيل JavaScript.</div></noscript>
+
+  <div id="splash" class="splash" aria-label="شاشة البداية">
+    <div class="splash-pattern"></div>
+    <img src="assets/images/logo.png" alt="شعار الجامع لكلام الجامع">
+    <h1>الجامع لكلام الجامع</h1>
+    <p>قراءةٌ وتعلّمٌ للقرآن الكريم</p>
+    <div class="loader" aria-hidden="true"></div>
+  </div>
+
+  <div id="app" class="app-shell" hidden>
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+      <div class="brand-mini" data-nav="home" role="button" tabindex="0">
+        <img src="assets/images/logo.png" alt="">
+        <div><strong id="pageTitle">الجامع</strong><small id="pageSubtitle">لكلام الجامع</small></div>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" data-nav="search" aria-label="البحث">⌕</button>
+        <button class="icon-btn" data-nav="settings" aria-label="الإعدادات">⚙</button>
+      </div>
+    </header>
+
+    <aside id="drawer" class="drawer" aria-hidden="true">
+      <div class="drawer-head">
+        <img src="assets/images/logo.png" alt="شعار التطبيق">
+        <div><h2>الجامع</h2><p>لكلام الجامع</p></div>
+        <button class="icon-btn" id="closeDrawer" aria-label="إغلاق">×</button>
+      </div>
+      <nav id="sideNav" class="side-nav"></nav>
+      <div class="drawer-foot">الإصدار <span id="appVersion">1.0.0</span></div>
+    </aside>
+    <div id="scrim" class="scrim" hidden></div>
+
+    <main id="view" class="view" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+      <button data-nav="home" aria-label="الرئيسية"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.2 12 4l9 7.2v8.3a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H4.5A1.5 1.5 0 0 1 3 19.5z"/></svg></span><small>الرئيسية</small></button>
+      <button data-nav="search" aria-label="البحث"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></span><small>البحث</small></button>
+      <button data-nav="bookmarks" aria-label="المحفوظات"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17L12 17l-6 3.5z"/></svg></span><small>المحفوظات</small></button>
+      <button data-nav="settings" aria-label="الإعدادات"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-2.83 2.83-.06-.06A1.7 1.7 0 0 0 15 19.4a1.7 1.7 0 0 0-1 .6 1.7 1.7 0 0 0-.4 1.1V21h-4v-.09A1.7 1.7 0 0 0 8.6 19.4a1.7 1.7 0 0 0-1.88.34l-.06.06-2.83-2.83.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-.6-1 1.7 1.7 0 0 0-1.1-.4H3v-4h.09A1.7 1.7 0 0 0 4.6 8.6a1.7 1.7 0 0 0-.34-1.88l-.06-.06 2.83-2.83.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-.6 1.7 1.7 0 0 0 .4-1.1V3h4v.09A1.7 1.7 0 0 0 15.4 4.6a1.7 1.7 0 0 0 1.88-.34l.06-.06 2.83 2.83-.06.06A1.7 1.7 0 0 0 19.4 9c.14.37.35.7.6 1 .29.3.68.48 1.1.5h.1v4h-.09c-.42.02-.81.2-1.1.5-.26.3-.47.63-.61 1z"/></svg></span><small>الإعدادات</small></button>
+    </nav>
+  </div>
+
+  <section id="sheet" class="sheet" aria-hidden="true">
+    <div class="sheet-handle"></div>
+    <header><div><h2 id="sheetTitle"></h2><p id="sheetSubtitle"></p></div><button class="icon-btn" id="closeSheet">×</button></header>
+    <div id="sheetBody" class="sheet-body"></div>
+  </section>
+  <div id="sheetScrim" class="scrim sheet-scrim" hidden></div>
+
+  <div id="audioDock" class="audio-dock" hidden>
+    <button id="audioToggle" class="audio-main">▶</button>
+    <div class="audio-info"><strong id="audioTitle">التلاوة</strong><small id="audioMeta"></small></div>
+    <audio id="audioElement" preload="none" playsinline></audio>
+    <audio id="myAudioElement" preload="metadata" playsinline hidden></audio>
+    <button id="audioStop" class="icon-btn">■</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input id="moduleFile" type="file" accept=".json,application/json" hidden>
+  <input id="backupFile" type="file" accept=".json,application/json" hidden>
+  <input id="myRecitationsFile" type="file" accept="audio/*,.mp3,.m4a,.aac,.ogg,.wav" multiple hidden>
+
+  <script src="assets/js/data/quran-data.js"></script>
+  <script src="assets/js/data/mushaf-pages.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
